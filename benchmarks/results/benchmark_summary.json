@@ -1,0 +1,65 @@
+{
+  "concurrency_sweep": [
+    {
+      "timestamp_utc": "2026-12-16T17:28:07.635482+00:00",
+      "check_concurrency": 40,
+      "check_timeout": 6.0,
+      "target_valid": 40,
+      "elapsed_sec": 36.101,
+      "sources_active": 16,
+      "scraped_unique": 6114,
+      "checked_total": 395,
+      "valid_total": 40,
+      "hit_rate_pct": 10.13,
+      "checks_per_sec": 10.94,
+      "valid_per_sec": 1.11,
+      "latency_ms": { "min": 927, "p50": 1450, "p95": 3664, "p99": 4706, "max": 4706 }
+    },
+    {
+      "timestamp_utc": "2026-12-16T17:28:34.514628+00:00",
+      "check_concurrency": 120,
+      "check_timeout": 6.0,
+      "target_valid": 40,
+      "elapsed_sec": 21.509,
+      "sources_active": 14,
+      "scraped_unique": 6111,
+      "checked_total": 612,
+      "valid_total": 40,
+      "hit_rate_pct": 6.54,
+      "checks_per_sec": 28.45,
+      "valid_per_sec": 1.86,
+      "latency_ms": { "min": 316, "p50": 1731, "p95": 5260, "p99": 6381, "max": 6381 }
+    },
+    {
+      "timestamp_utc": "2026-12-16T17:28:47.634793+00:00",
+      "check_concurrency": 200,
+      "check_timeout": 6.0,
+      "target_valid": 40,
+      "elapsed_sec": 8.322,
+      "sources_active": 14,
+      "scraped_unique": 6111,
+      "checked_total": 302,
+      "valid_total": 40,
+      "hit_rate_pct": 13.25,
+      "checks_per_sec": 36.29,
+      "valid_per_sec": 4.81,
+      "latency_ms": { "min": 765, "p50": 1785, "p95": 2815, "p99": 4013, "max": 4013 }
+    }
+  ],
+  "live_sample": {
+    "timestamp_utc": "2026-12-16T17:29:48.403450+00:00",
+    "check_concurrency": 160,
+    "check_timeout": 6.5,
+    "target_valid": 100,
+    "elapsed_sec": 56.005,
+    "sources_active": 13,
+    "scraped_unique": 6111,
+    "checked_total": 2224,
+    "valid_total": 100,
+    "hit_rate_pct": 4.5,
+    "checks_per_sec": 39.71,
+    "valid_per_sec": 1.79,
+    "valid_by_protocol": { "http": 28, "https": 5, "socks4": 23, "socks5": 44 },
+    "latency_ms": { "min": 156, "p50": 1490, "p95": 5161, "p99": 5497, "max": 6418 }
+  }
+}
