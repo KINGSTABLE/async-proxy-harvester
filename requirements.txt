@@ -1,0 +1,4 @@
+aiohttp>=3.9.0
+aiohttp-socks>=0.8.0
+matplotlib>=3.8.0
+pytest>=8.0.0
